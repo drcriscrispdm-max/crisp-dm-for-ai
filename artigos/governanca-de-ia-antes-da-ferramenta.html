@@ -53,6 +53,24 @@ a{color:var(--c1)}
 .seguir{margin-top:20px}
 .autor{background:var(--card);border-radius:14px;padding:20px 24px;margin-top:40px}
 .autor p{margin:0 0 8px}
+.baixar{display:inline-block;margin-top:14px;padding:8px 14px;border:1px solid var(--mut);border-radius:8px;color:var(--tx);text-decoration:none;font-weight:600;font-size:.92rem}
+.baixar:hover{border-color:var(--c1);color:var(--c1)}
+.so-pdf{display:none}
+@media print{
+@page{size:A4;margin:16mm 18mm}
+:root{--bg:#fff;--card:#f2f5f9;--tx:#111;--mut:#555;--c1:#0b6e80;--c2:#b35400}
+body{font-size:11pt;line-height:1.5}
+.w{max-width:none;padding:0}
+.menu,.voltar,.baixar{display:none}
+.so-pdf{display:block;color:var(--mut);font-size:9.5pt}
+header{padding:0 0 10px}
+h1{font-size:22pt}
+.texto{font-size:11pt}
+.texto h2{font-size:14pt;margin:20px 0 6px;break-after:avoid}
+.b1,.b2{color:#fff}
+.livros,.autor,.card{break-inside:avoid}
+footer{margin:24px 0 0}
+}
 </style>
 </head>
 <body>
@@ -66,6 +84,8 @@ a{color:var(--c1)}
 <header>
 <h1>Governança de IA antes da ferramenta: prompt bonito não limpa dado antigo</h1>
 <p class="meta">Por Sérgio Galvão &middot; <time datetime="2026-11-12">12 de novembro de 2026</time></p>
+<p class="so-pdf">Leia online: https://drcriscrispdm-max.github.io/crisp-dm-for-ai/artigos/governanca-de-ia-antes-da-ferramenta.html</p>
+<a class="baixar" href="pdf/governanca-de-ia-antes-da-ferramenta.pdf" download>Baixar este artigo em PDF</a>
 </header>
 
 <div class="texto">

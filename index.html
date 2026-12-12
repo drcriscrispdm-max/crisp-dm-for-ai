@@ -39,10 +39,17 @@ p{max-width:68ch}
 h3{margin-top:40px}
 footer{margin:56px 0 40px;color:var(--mut);font-size:.9rem}
 a{color:var(--c1)}
+.menu{display:flex;flex-wrap:wrap;gap:6px 22px;padding:18px 0 0;font-weight:600}
+.menu a{color:var(--mut);text-decoration:none;padding:6px 0}
+.menu a:hover,.menu a[aria-current]{color:var(--c1)}
 </style>
 </head>
 <body>
 <div class="w">
+<nav class="menu" aria-label="Menu principal">
+<a href="./" aria-current="page">Início</a>
+<a href="artigos/">Artigos</a>
+</nav>
 <header>
 <h1>CRISP-DM for AI</h1>
 <p class="sub">Onde projetos de IA recebem triagem, tratamento e governança.</p>
